@@ -1,0 +1,44 @@
+@import url('fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: 'Montserrat', sans-serif ;
+    overflow-x: hidden;
+    background-color: rgb(218, 208, 187) !important;
+}
+
+#menu a{
+    font-size: 18px;
+    font-weight:bold;
+    color: rgb(181, 137, 203);
+}
+#menu button {
+    font-size: 18px;
+    font-weight:bold;
+    background-color: rgb(153, 75, 225);
+}
+
+/*slider de imagenes*/
+
+.carousel-inner{
+    max-height: 100rem;
+}
+
+/*-------------media queries pantalla----------*/
+
+@media (max-width: 768px) {
+#intro {
+    width: 90% !important;}
+}
+.servicio-fila {
+    width: 100% !important;
+    text-align: center;
+}
+
+/*-----media queries pantalla extra -sm-------*/
+
+@media(max-width: 576px) {
+    .icono-wrap {
+        flex-wrap: wrap;
+        justify-content: center !important;
+    }
+}
